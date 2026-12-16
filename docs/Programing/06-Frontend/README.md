@@ -1,0 +1,13 @@
+# Frontend
+
+Up: [Prep index](../README.md)
+
+Web fundamentals, TypeScript and Angular.
+
+## Subfolders
+
+- [01-HTML-CSS](./01-HTML-CSS/README.md): Markup and styling.
+- [02-JavaScript](./02-JavaScript/README.md): Core JavaScript.
+- [03-TypeScript](./03-TypeScript/README.md): TypeScript language.
+- [04-Angular](./04-Angular/README.md): The Angular framework.
+- [05-Micro-Frontends](./05-Micro-Frontends/README.md): Splitting a frontend into independently deployed parts.
