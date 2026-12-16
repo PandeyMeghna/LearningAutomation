@@ -1,2 +1,3 @@
-# LearningAutomation
-playwright automation via js or dotnet c#
+# playwright-sample-project
+
+## **Overview:**
