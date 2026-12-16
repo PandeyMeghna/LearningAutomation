@@ -104,6 +104,71 @@ public class TestRun
 
 ---
 
+## 5b. Real-World Uses of Structs
+
+**Built into .NET (you already use these):**
+
+| Struct | What it represents |
+|---|---|
+| `int`, `double`, `bool`, `char`, `decimal` | Basic number and flag types |
+| `DateTime`, `DateTimeOffset`, `TimeSpan` | Dates and durations |
+| `Guid` | Unique IDs |
+| `Nullable<T>` (`int?`) | A value that may be missing |
+| `KeyValuePair<K,V>` | One entry when looping over a `Dictionary` |
+| `Span<T>`, `ReadOnlySpan<T>` | A view over memory, no copying, no allocation |
+| `ValueTuple` `(int, string)` | Returning multiple values from a method |
+| `CancellationToken` | Passed everywhere in async code |
+| `enum` types | Every enum is a struct underneath |
+
+**Where you would write your own:**
+
+1. **Money, units, measurements** (small values where same data = same thing)
+
+```csharp
+public readonly record struct Money(decimal Amount, string Currency);
+public readonly record struct Temperature(double Celsius);
+```
+
+2. **Strongly typed IDs** (very common in modern C#, no heap allocation)
+
+```csharp
+public readonly record struct OrderId(Guid Value);
+public readonly record struct CustomerId(Guid Value);
+
+void Ship(OrderId order, CustomerId customer) { }
+// Ship(customerId, orderId);   // compile error: can't mix them up
+```
+
+3. **Coordinates, sizes, colors**, like `System.Drawing.Point`, `Color`, or Unity's `Vector3`.
+
+4. **High-volume data.** An array of structs is stored in one contiguous block. An array of class objects is an array of pointers to scattered heap objects.
+
+```csharp
+struct Tick { public long Time; public double Price; }
+Tick[] ticks = new Tick[1_000_000];   // one block, no per-item objects
+```
+
+Games (millions of vectors per second), trading and telemetry, and parsers (`Span<T>`, `ValueTask`) use this to avoid garbage.
+
+5. **Returning several values without a class**
+
+```csharp
+(int Passed, int Failed) RunTests() => (8, 2);
+var (passed, failed) = RunTests();
+```
+
+**In an automation project:**
+- A step result: `readonly record struct StepResult(string Name, bool Passed, TimeSpan Duration)`
+- Screen positions for clicks or image comparison: a `Pixel` or `Rect` struct
+- Strongly typed IDs for test cases or users
+- Retry settings: `readonly record struct RetryPolicy(int Count, TimeSpan Delay)`
+
+Page objects, drivers and test runners stay as classes.
+
+**Don't use a struct for** anything with identity or behavior (`Customer`, `HttpClient`, `DbContext`), or anything large or mutable.
+
+---
+
 ## 6. Gotchas
 
 **1. Changing a struct inside a list does not work**
@@ -122,6 +187,38 @@ list[0] = p;             // put the changed copy back
 **3. Boxing.** Putting a struct into an `object` or an interface variable allocates it on the heap (boxing). You lose the benefit and add cost. See [Boxing and Unboxing](03-Boxing-and-Unboxing.md).
 
 **4. Big structs are slow.** Every assignment and every by-value method call copies all the fields.
+
+What this means:
+
+```csharp
+class  BigClass  { public long A, B, C, D, E, F, G, H; }   // 64 bytes of data
+struct BigStruct { public long A, B, C, D, E, F, G, H; }   // 64 bytes of data
+
+void ProcessC(BigClass x) { }
+void ProcessS(BigStruct x) { }
+
+ProcessC(obj);   // copies only the reference (8 bytes), however big the class is
+ProcessS(s);     // copies all 64 bytes into the method
+var t = s;       // copies all 64 bytes again
+```
+
+It adds up in loops, return values and collections:
+
+```csharp
+for (int i = 0; i < 10_000_000; i++)
+    ProcessS(s);               // 10 million copies of 64 bytes
+
+BigStruct Get() => s;          // copies on return
+var item = list[0];            // copies the struct out of the list
+foreach (var x in bigStructs)  // copies each element into x
+```
+
+A small struct like `Point { int X, Y }` (8 bytes) is as cheap to copy as a reference. That is where the "about 16 bytes or less" guideline comes from. Past that size, copying can cost more than the heap allocation you were trying to avoid.
+
+How to avoid it:
+- Make it a class if it is large (simplest fix).
+- Pass by reference with `in` (works best with `readonly struct`): `void Process(in BigStruct x)` passes a pointer, so nothing is copied.
+- Keep structs small (two `int`s, one `Guid`).
 
 ---
 
