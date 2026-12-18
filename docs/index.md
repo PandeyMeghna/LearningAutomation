@@ -61,3 +61,47 @@ answer should be easy to understand & visually easy to memorize. use diagrams/ta
 
 create markdown files. also since these are too many topcics & maybe creating those many md files not feasible.
 so if you want you can group topics into one & tthn create md files
+
+
+-------------------------prompt 3--------------------
+
+
+Act as a senior technical architect who is an expert in [technology, e.g. C# and .NET], and a good teacher who explains things simply.
+
+## Goal
+Help me understand [topic or area, e.g. "Async and Multithreading in C#"].
+Write the notes as markdown files in the `[folder name]` folder under `[full folder path]`.
+
+## Topics (cover all of them)
+[paste your topic list here, one per line]
+
+## File structure
+- If there are many topics, group related ones into a few files. Choose the grouping yourself and number the files in a sensible learning order.
+- Add Prev / Next links at the bottom of each file, and link each topic to its file in the folder's README.
+
+## Structure of each file
+1. **"What Is This About?"**: a short intro paragraph (not a one-liner). Say what problem the topic solves, what the note covers, and give a short summary to remember.
+2. **Explanation of each topic**: what it is and how it works internally, in simple words.
+3. **Code examples**: short C# examples that show how it works.
+4. **Methods explained**: for each class or API, a table of its main methods and what each one does in plain words. Where it helps, add a real-life comparison or a step-by-step trace of how the state changes (for example, the queue after each Enqueue/Dequeue).
+5. **Where it's used in real projects**: 1–2 real-world scenarios per main topic, with a small code example.
+6. **Which one should I use?**: a comparison table or decision flowchart when there are several similar options.
+7. **Interview questions**, formatted like this:
+   - each question as a `### Q1. ...` heading
+   - the answer in a blockquote that starts with `> **Answer:**`
+   - a code block or comparison table under the answer when it helps
+   - a `---` line between questions
+
+## Explaining difficult topics
+If a topic is abstract or usually confusing, explain it this way:
+- start with **the problem**: show what goes wrong without it
+- then give a simple **real-life analogy**
+- then the code, starting with the easiest way and then the full way
+
+## Style
+- Keep it simple and beginner-friendly. Explain any technical term the first time you use it.
+- Cover every important point, but keep each explanation fairly short.
+- Make it easy to memorize visually: use tables, diagrams (Mermaid or ASCII), flowcharts and code blocks wherever they help.
+- Use plain markdown with normal links. No Obsidian syntax and no "Cheat Sheet" sections.
+
+When you're done, list the files you created and the topics in each one.
