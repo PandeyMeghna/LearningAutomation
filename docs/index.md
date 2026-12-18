@@ -1,86 +1,63 @@
-# playwright-sample-project
+Hey claude,
 
-## **Overview:**
+I want you to go through my resume calculate ATS score.
 
-This is a sample Playwright project using Typescript as scripting language and uses playwright-testrunner to execute test cases. This is a Data Driven framework focused on separating the test scripts logic and the test data from each other. This allows us to create test automation scripts by passing different sets of test data. The test data set is kept in an external Excel Sheet. The test scripts connect to the external Excel sheet to get the test data. This framework significantly reduces the number of test scripts compared to a modular based framework when we need to test for multiple sets of data for same functionality.
+I'm also attaching a word file which basically conatins all of the information about my previous project in dell client(in EY).
+"C:\LearningAutomation\Programing\Dell.docs"
+"C:\LearningAutomation\Programing\Resume.pdf"
+"C:\LearningAutomation\Programing\DSA Arch with MFEs.png"
+"C:\LearningAutomation\Programing\DSA flow.png"
+Attaching two png files as well.
 
-For Demo purpose UI test cases are created on [advantageonlineshopping.com](http://advantageonlineshopping.com/) site and API test cases are created on these [SOAP API](https://www.advantageonlineshopping.com/accountservice/ws/accountservice.wsdl) & [REST API](https://fakestoreapi.com) endpoints.
+Mainly i have been into two projects:
 
-## Features
+1. DSA(DELL SALES APPLICATION) where I worked for 4 years worked on many MFE's &uploaded word file contains most of information about our work.
+2. Reverse E commerce(VnR) VerifyandReview aka PolicyAPI aka streamliner which mainly handles operation related to if customer cancels. consumer or commercial. main part is Return/Credit & Exchange. Here in this team mainly I have worked on implemenation of frictionless small dollor returns where if customer buys anything less than 50 dol & he cancels it then he will get full credit. though I'm not sure if all these things will be needed.
 
-- This framework has built in library to operate on UI, API (both SOAP & REST API) and DB (MSSQL, DB2 & Oracle).
-- Supports execution of tests in different browsers.
-- Test data is stored in an Excel sheet and from this Excel sheet user can control the test cases that needs to be run.
-- User also has full control to run test in different modes from the Excel sheet.
-- Allows transfer of data between test cases.
-- Has utility built in for file download, Read PDF files etc.
-- Generates Playwright's HTML Report, Allure Report & JUnit Report in HTML format for each exaction. 
-- Allure & Playwright report including snapshots and video in case of test failure.
-- Test execution logs are captured in the log file.
-- All the playwright related config is controlled by playwright config file.
-- Environment variables can be modified at runtime and its controlled by .env file.
-- Easy and simple integration to CI/CD tools like Jenkins.
+I dont want you to add anything in resume or modify. just give me the content in md file. which later if I share you you can build that resume for me.
 
-#### Supported Browsers
-1. Chrome - default browser
-2. Firefox
-3. MS Edge
-4. WebKit - web browser engine used by Safari
+I also want you to give me a complete architecture of project how to explain to interviewer.
+what all things he can ask & I basically need to make him understand that most of the topics I have used in the project while in EY(though I might have not used them)
+for ex. kafka, microservice architecture, docker, kubernetes we have used PCF, secret management
+reselince pattern, architecture. angular, devops. security measurement.
+also what all stuff I can tell him related to AI which I have implemented in this project.
+I will have to fake it to interviewer about my stuff. though it should look real 
 
-#### Run Mode Details
-| Mode | Execl Value |Description |
-| ------ | ------ | ------ |
-|Normal|Blank| 	Runs the tests sequentially|
-|Serial|serial| 	Runs the tests sequentially. On test failure, all subsequent tests are skipped|
-|Parallel|parallel| 	Runs the tests parallelly, this is ideal when tests in the scenario are independent of one another|
+Also add some % amount of profit or something which have impacted bussiness in larger scale in positive way.
+based on my functionality or manual work got reduced because of my code or a particular feature. I beilieve doing this or adding in resume will hv positive impact.
 
-#### Steps to use
-##### 1. Installation
+create a detailed md file for explanation for all these.
 
-Playwright framework requires [Node.js](https://nodejs.org/) v14+ to run.
 
-Code from github need to be [download](https://github.com/VinayKumarBM/playwright-sample-project/archive/refs/heads/master.zip) OR [cloned](https://github.com/VinayKumarBM/playwright-sample-project.git) using git command.
 
-Installing the dependencies.
-```sh
-npm ci
-```
-##### 2. Test creation
-- Create Test file with extenstion .spec.ts. Eg LoginTest.spec.ts
-- In the testData excel create a sheet with name of test. Eg. LoginTest
-- Create a execution sheet and make an entry of new test case. Eg. in the Regression sheet add a row for new test LoginTest and update other columns like run, mode etc.
 
-##### 3. Execution
-To run test suite use below command.
-```sh
-npm run create:suite SHEET=<SheetName> && npm test
-```
-**Note:** SheetName needs to be updated.
+-------------------PROMPT 2----------------------
 
-To run individual test locally use below command.
-```sh
-set TEST_NAME=<TestFileName> && npm run local:test
-```
-**Note:** Using set command we are setting the local TestFileName.
+Hey claude act as a senior technical architect who is expert in c# and .net. & your are a good teacher.
+explains in a very understandable way.
 
-To change any environment configuration in .env file at run time use set command.
-Eg: To change browser to MS Edge use below command
-```sh
-set BROWSER=edge
-```
-Similar command can be used to update other environment configuration
+I want to understanding the Collections and generics in c#.
 
-To generate Allure report use below command
-```sh
-npm run report
-```
+These are the following topics which I want to learn & these are the topics in 04-Collections-and-Generics folder under basic of c#.
+[ ] Array vs ArrayList vs List<T>
+[ ] Dictionary vs Hashtable
+[ ] HashSet, SortedSet, SortedDictionary, SortedList
+[ ] Queue, Stack, LinkedList
+[ ] IEnumerable vs ICollection vs IList vs IReadOnly* interfaces
+[ ] IEnumerator, iterators and yield return
+[ ] IComparable vs IComparer, IEqualityComparer
+[ ] Generics, constraints, generic methods
+[ ] Covariance and contravariance (in/out)
+[ ] Concurrent collections (ConcurrentDictionary, BlockingCollection)
+[ ] Immutable and frozen collections
+[ ] Time complexity of common collections
 
-##### 4. Report & Logs
-Playwright HTML report will be present inside
-```sh
-test-results/results/index.html
-```
-Execution log will be present in the log file.
-```sh
-test-results/logs/execution.log
-```
+I want to understand these things with code examples. how they are works?
+explain these topics properly & dont miss any important point.
+try to keep answer not too long.
+try to keep it simple which I can understand easily
+Cover if any important interview question for these topics.
+answer should be easy to understand & visually easy to memorize. use diagrams/tables/code blocks/ flowchart which ever necessary to understand the topic.
+
+create markdown files. also since these are too many topcics & maybe creating those many md files not feasible.
+so if you want you can group topics into one & tthn create md files
