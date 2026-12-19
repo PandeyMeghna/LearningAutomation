@@ -252,7 +252,5 @@ The core idea or logic in one or two lines, plus any important thing I must reme
 - Mark the most important concepts with ⭐ so I know what to focus on first.
 - Use plain markdown with normal links. No Obsidian syntax and no "Cheat Sheet" sections.
 
-## Delivery
-[Optional: Write one file at a time. Start with file 1 and wait for me to say "next" before continuing.]
 
 When you're done, list the files you created and the topics in each one.
