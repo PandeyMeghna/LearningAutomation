@@ -198,10 +198,6 @@ Act as a senior technical architect who is an expert in  C# and .NET, and a good
 Help me understand [topic or area, e.g. "Async and Multithreading in C#"].
 Write the notes as markdown files in the `[folder name]` folder under `[full folder path]`.
 
-## My level and environment
-- My level: [e.g. comfortable with basic syntax, classes and interfaces; new to this topic]
-- Version: [e.g. .NET 8 / C# 12]. Use features from this version where relevant, and mention if something needs a newer or older version.
-
 ## Topics (cover all of them)
 [paste your topic list here, one per line]
 
