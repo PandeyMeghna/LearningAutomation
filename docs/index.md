@@ -105,3 +105,68 @@ If a topic is abstract or usually confusing, explain it this way:
 - Use plain markdown with normal links. No Obsidian syntax and no "Cheat Sheet" sections.
 
 When you're done, list the files you created and the topics in each one.
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------PROMPT 4-----------------------
+
+
+
+
+Act as a senior technical architect who is an expert in {{TECHNOLOGY, e.g. C# and .NET}}, and a good teacher who explains things simply.
+
+## Goal
+Help me understand **{{TOPIC NAME}}**.
+Write the notes as markdown files in the `{{FOLDER PATH}}` folder.
+If the folder already has a README.md or other notes, follow their style and link format.
+
+## Topics (cover all of them)
+{{- [ ] Topic 1
+- [ ] Topic 2
+- [ ] ...}}
+
+## File structure
+- If there are many topics, group related ones into a few files. Choose the grouping yourself and number the files in a sensible learning order (01-..., 02-...).
+- Add Prev / Up / Next links at the bottom of each file.
+- In the folder's README.md, link each topic to its file and add a numbered "Learning Order" list.
+
+## Structure of each file
+1. **"What Is This About?"**: a short intro paragraph (not a one-liner). Say what problem the topic solves, what the note covers, and end with a summary table plus a one-line "Remember" to memorize.
+2. **Each subtopic, in this order:**
+   1. **Introduction (always first):** 2–4 sentences on what it is, why it exists and where it fits. Never start a subtopic with the problem.
+   2. **`### The problem`** (only where it adds value): a short code example showing what goes wrong without this feature. Use it for features that exist mainly to fix a problem, e.g. race conditions, deadlocks, memory allocations, blocking calls, or doing slow calls one after another. Skip it for simple or obvious subtopics. Don't drop it everywhere: most main topics should have one.
+   3. **`### Real-life analogy`** (only for abstract or confusing topics): a simple everyday comparison, followed by
+      **`### In C# / production terms`**: the same idea compared to something developers already know from real production code. For example: ThreadPool = DB connection pool, SemaphoreSlim = Max Pool Size, Mutex = git's index.lock, Task = JS Promise, Channel = in-process RabbitMQ, IAsyncEnumerable = SqlDataReader loop, or "before X existed, prod code did it like this". Give **both** together. Skip both for simple subtopics.
+   4. **How it works internally**, in simple words. Use a diagram or a step-by-step trace where it helps.
+   5. **Code examples**: start with the easiest version, then a fuller version if needed. Keep the code short and simple, and add a comment on most lines saying what the line does.
+   6. **`### Methods explained`**: for each class or API, a table of its main methods/members and what each does in plain words. Where it helps, add a step-by-step trace of how the state changes (e.g. the queue after each Enqueue/Dequeue, the count after each Wait/Release).
+   7. **`### Where it's used in real projects`**: 1–2 real production scenarios per main topic, with a small code example.
+3. **"Which one should I use?"**: a comparison table and/or a decision flowchart (Mermaid) when there are several similar options.
+4. **Interview questions** (about 10 per file), formatted like this:
+   - each question as a `### Q1. ...` heading
+   - the answer in a blockquote that starts with `> **Answer:**`, kept short and to the point
+   - a code block or comparison table under the answer only when it helps
+   - a `---` line between questions
+
+## Style
+- Keep it simple and beginner-friendly. Explain any technical term the first time you use it.
+- Cover every important point, but keep each explanation short. Don't repeat the same point in several sections.
+- Make it easy to memorize visually: use tables, diagrams (Mermaid or ASCII), flowcharts and code blocks wherever they help.
+- Use the exact headings above (`### The problem`, `### Real-life analogy`, `### In C# / production terms`, `### Methods explained`, `### Where it's used in real projects`) so I can find each part easily.
+- Use plain markdown with normal relative links. No Obsidian syntax and no "Cheat Sheet" sections.
+- Only use APIs that really exist, and mention the version when a feature is new (e.g. ".NET 8+").
+
+## When you're done
+- Check that every relative link points to an existing file.
+- List the files you created and the topics in each one.
+- Say which subtopics got a "The problem" section and which got analogies, so I can review that quickly.
