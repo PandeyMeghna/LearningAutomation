@@ -192,7 +192,7 @@ If the folder already has a README.md or other notes, follow their style and lin
 
 
 
-Act as a senior technical architect who is an expert in [technology, e.g. C# and .NET], and a good teacher who explains things simply.
+Act as a senior technical architect who is an expert in  C# and .NET, and a good teacher who explains things simply.
 
 ## Goal
 Help me understand [topic or area, e.g. "Async and Multithreading in C#"].
