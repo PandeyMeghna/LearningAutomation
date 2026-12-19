@@ -170,3 +170,89 @@ If the folder already has a README.md or other notes, follow their style and lin
 - Check that every relative link points to an existing file.
 - List the files you created and the topics in each one.
 - Say which subtopics got a "The problem" section and which got analogies, so I can review that quickly.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------PROMPT 5--------------
+
+
+
+
+Act as a senior technical architect who is an expert in [technology, e.g. C# and .NET], and a good teacher who explains things simply.
+
+## Goal
+Help me understand [topic or area, e.g. "Async and Multithreading in C#"].
+Write the notes as markdown files in the `[folder name]` folder under `[full folder path]`.
+
+## My level and environment
+- My level: [e.g. comfortable with basic syntax, classes and interfaces; new to this topic]
+- Version: [e.g. .NET 8 / C# 12]. Use features from this version where relevant, and mention if something needs a newer or older version.
+
+## Topics (cover all of them)
+[paste your topic list here, one per line]
+
+## File structure
+- If there are many topics, group related ones into a few files. Choose the grouping yourself and number the files in a sensible learning order.
+- Add Prev / Next links at the bottom of each file, and link each topic to its file in the folder's README.
+
+## Structure of each file
+0. **Table of Contents**: right after the file title, add a clickable table of contents with normal markdown anchor links. List "What Is This About?", every topic, "Common Mistakes" where present, "Try It Yourself" and "Interview Questions".
+1. **"What Is This About?"**: a short intro paragraph (not a one-liner). Say what problem the topic solves, what the note covers, and give a short summary to remember. Add one line, "Before you read this", naming any prerequisites.
+2. **Explanation of each topic**: follow the flow in "How to explain each topic" below.
+3. **Code examples**: short, runnable C# examples that show how it works. Put the expected output in comments (`// Output: ...`).
+4. **Methods explained**: for each class or API, a table of its main methods and what each one does in plain words. Where it helps, add a real-life comparison or a step-by-step trace of how the state changes (for example, the queue after each Enqueue/Dequeue).
+5. **Where it's used in real projects**: 1–2 real-world scenarios per main topic, with a small code example.
+6. **Which one should I use?**: a comparison table or decision flowchart when there are several similar options.
+7. **Common mistakes and gotchas**: for each main topic, 2–4 short bullets on mistakes beginners make. Show a ❌ wrong / ✅ right code pair where it helps.
+8. **Try it yourself**: 2–3 small practice exercises at the end of each file (easy to medium), with the answers listed right below them.
+9. **Interview questions**, formatted like this:
+   - each question as a `### Q1. ...` heading
+   - the answer in a blockquote that starts with `> **Answer:**`
+   - a code block or comparison table under the answer when it helps
+   - a `---` line between questions
+   - mark must-know questions with ⭐
+
+## How to explain each topic
+Apply this flow to every topic. Keep it short for easy topics and go deeper for abstract or confusing ones.
+
+### 1. 🧭 In a Nutshell
+A small description of the topic: what it is, what it does, and how it does it, in simple words.
+
+### 2. 🎯 Why Do We Need It?
+Explain the need behind the topic and what problem it solves. Start with what the topic gives you or what need it fulfils, then show the pain it removes. Do not open this part with a heading or sentence like "The Problem" or with broken code.
+
+### 3. 🌍 Real-Life Analogy and Real Project View *(include only where it really helps understanding)*
+- First, a simple real-life analogy.
+- Then a code-level or production-level picture: how it is typically used or deployed in a real application, and what would have gone wrong if it had been used or deployed the other way (for example, slow performance, bugs, crashes, memory issues or hard-to-maintain code).
+
+### 4. 💻 Code: Simple First, Then Full
+Show the simplest working example first, with a short explanation. Then show the full version and explain it step by step.
+
+### 5. 🔑 Key Takeaway
+The core idea or logic in one or two lines, plus any important thing I must remember. Add a short memory hook (a mnemonic, a rule of thumb or a one-line comparison) where it helps.
+
+## Style
+- Keep it simple and beginner-friendly. Explain any technical term the first time you use it.
+- Cover every important point, but keep each explanation fairly short.
+- Make it easy to memorize visually: use tables, diagrams (Mermaid or ASCII), flowcharts and code blocks wherever they help.
+- Mark the most important concepts with ⭐ so I know what to focus on first.
+- Use plain markdown with normal links. No Obsidian syntax and no "Cheat Sheet" sections.
+
+## Delivery
+[Optional: Write one file at a time. Start with file 1 and wait for me to say "next" before continuing.]
+
+When you're done, list the files you created and the topics in each one.
