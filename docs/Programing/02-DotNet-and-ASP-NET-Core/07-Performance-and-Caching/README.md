@@ -4,13 +4,21 @@ Up: [.NET & ASP.NET Core](../README.md)
 
 .NET caching APIs, pooling and diagnostics tools.
 
+## Learning Order
+
+1. [In-Memory Caching with IMemoryCache](01-In-Memory-Caching-IMemoryCache.md)
+2. [Distributed Caching and HybridCache](02-Distributed-Caching-and-HybridCache.md)
+3. [Response Caching, Output Caching and Compression](03-Response-Caching-Output-Caching-and-Compression.md)
+4. [Object Pooling](04-Object-Pooling.md)
+5. [Diagnostics with dotnet-trace, dotnet-counters and dotnet-dump](05-Diagnostics-dotnet-trace-counters-dump.md)
+
 ## Topics
 
 - [ ] [In-memory caching (IMemoryCache)](01-In-Memory-Caching-IMemoryCache.md)
 - [ ] [Distributed caching (IDistributedCache, Redis)](02-Distributed-Caching-and-HybridCache.md)
 - [ ] [Response caching vs output caching](03-Response-Caching-Output-Caching-and-Compression.md)
-- [ ] [HybridCache](02-Distributed-Caching-and-HybridCache.md)
-- [ ] [Response compression](03-Response-Caching-Output-Caching-and-Compression.md)
+- [ ] [HybridCache](02-Distributed-Caching-and-HybridCache.md#3-hybridcache)
+- [ ] [Response compression](03-Response-Caching-Output-Caching-and-Compression.md#4-response-compression)
 - [ ] [Object pooling](04-Object-Pooling.md)
 - [ ] [Diagnostics: dotnet-trace, dotnet-counters, dotnet-dump](05-Diagnostics-dotnet-trace-counters-dump.md)
 
