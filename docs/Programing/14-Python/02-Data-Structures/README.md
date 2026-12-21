@@ -13,3 +13,5 @@ Lists, tuples, dictionaries and sets.
 - [ ] Slicing and indexing
 - [ ] List, dict and set comprehensions
 - [ ] Mutable vs immutable types
+- [ ] Shallow vs deep copy
+- [ ] collections module: Counter, defaultdict, deque, namedtuple

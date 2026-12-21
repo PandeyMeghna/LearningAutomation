@@ -9,4 +9,5 @@ Python interview practice.
 - [ ] Core Python questions: types, mutability, list vs tuple
 - [ ] Functions, decorators and generators questions
 - [ ] OOP questions
+- [ ] Memory management, garbage collection and the GIL
 - [ ] Coding exercises

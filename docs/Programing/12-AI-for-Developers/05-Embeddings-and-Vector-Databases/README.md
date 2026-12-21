@@ -6,7 +6,8 @@ Searching by meaning with vectors.
 
 ## Topics
 
-- [ ] Embeddings and vector databases
+- [ ] What embeddings are and how to create them
+- [ ] What a vector database is and why it is needed
 - [ ] Cosine similarity and semantic search
 - [ ] Chunking text
 - [ ] Hybrid search (keyword + vector)

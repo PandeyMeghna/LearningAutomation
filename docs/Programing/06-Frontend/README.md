@@ -2,7 +2,7 @@
 
 Up: [Prep index](../README.md)
 
-Web fundamentals, TypeScript and Angular.
+Web fundamentals, TypeScript, Angular and React.
 
 ## Subfolders
 
@@ -10,4 +10,5 @@ Web fundamentals, TypeScript and Angular.
 - [02-JavaScript](./02-JavaScript/README.md): Core JavaScript.
 - [03-TypeScript](./03-TypeScript/README.md): TypeScript language.
 - [04-Angular](./04-Angular/README.md): The Angular framework.
-- [05-Micro-Frontends](./05-Micro-Frontends/README.md): Splitting a frontend into independently deployed parts.
+- [05-React](./05-React/README.md): The React library.
+- [06-Micro-Frontends](./06-Micro-Frontends/README.md): Splitting a frontend into independently deployed parts.

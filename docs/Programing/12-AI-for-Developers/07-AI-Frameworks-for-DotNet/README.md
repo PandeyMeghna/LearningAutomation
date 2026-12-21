@@ -6,8 +6,8 @@ Up: [AI for Developers](../README.md)
 
 ## Topics
 
-- [ ] Semantic Kernel, Azure OpenAI
-- [ ] Microsoft.Extensions.AI
+- [ ] Semantic Kernel: kernel, plugins, prompt functions
+- [ ] Choosing between Microsoft.Extensions.AI, Semantic Kernel and Agent Framework
 - [ ] Microsoft Agent Framework
 - [ ] Azure AI Foundry and Azure AI services
 - [ ] ML.NET and ONNX Runtime

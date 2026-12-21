@@ -6,14 +6,14 @@ How .NET runs code: CLR, compilation, assemblies, versions.
 
 ## Topics
 
-- [ ] CLR, CTS, CLS, IL, JIT
-- [ ] Managed vs unmanaged code, managed code execution process
-- [ ] Assemblies: DLL vs EXE, GAC
-- [ ] .NET Framework vs .NET Core vs .NET 5+
-- [ ] LTS vs STS releases, what's new per version
-- [ ] csproj, SDK, target frameworks
-- [ ] NuGet packages
-- [ ] Native AOT
+- [ ] [CLR, CTS, CLS, IL, JIT](01-CLR-IL-JIT-and-Managed-Code.md)
+- [ ] [Managed vs unmanaged code, managed code execution process](01-CLR-IL-JIT-and-Managed-Code.md)
+- [ ] [Assemblies: DLL vs EXE, GAC](02-Assemblies-DLL-EXE-and-GAC.md)
+- [ ] [.NET Framework vs .NET Core vs .NET 5+](03-DotNet-Versions-Framework-Core-LTS-STS.md)
+- [ ] [LTS vs STS releases, what's new per version](03-DotNet-Versions-Framework-Core-LTS-STS.md)
+- [ ] [csproj, SDK, target frameworks](04-csproj-SDK-Target-Frameworks-and-NuGet.md)
+- [ ] [NuGet packages](04-csproj-SDK-Target-Frameworks-and-NuGet.md)
+- [ ] [Native AOT](05-Native-AOT.md)
 
 ## See also
 

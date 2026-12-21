@@ -13,5 +13,6 @@ Setup, syntax, types, conditions and loops.
 - [ ] Strings and f-strings
 - [ ] Input and output
 - [ ] if / elif / else
+- [ ] match / case (pattern matching)
 - [ ] for and while loops, range, break and continue
 - [ ] Python vs C#: key differences

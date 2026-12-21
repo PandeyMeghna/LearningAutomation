@@ -6,13 +6,13 @@ Up: [.NET & ASP.NET Core](../README.md)
 
 ## Topics
 
-- [ ] In-memory caching (IMemoryCache)
-- [ ] Distributed caching (IDistributedCache, Redis)
-- [ ] Response caching vs output caching
-- [ ] HybridCache
-- [ ] Response compression
-- [ ] Object pooling
-- [ ] Diagnostics: dotnet-trace, dotnet-counters, dotnet-dump
+- [ ] [In-memory caching (IMemoryCache)](01-In-Memory-Caching-IMemoryCache.md)
+- [ ] [Distributed caching (IDistributedCache, Redis)](02-Distributed-Caching-and-HybridCache.md)
+- [ ] [Response caching vs output caching](03-Response-Caching-Output-Caching-and-Compression.md)
+- [ ] [HybridCache](02-Distributed-Caching-and-HybridCache.md)
+- [ ] [Response compression](03-Response-Caching-Output-Caching-and-Compression.md)
+- [ ] [Object pooling](04-Object-Pooling.md)
+- [ ] [Diagnostics: dotnet-trace, dotnet-counters, dotnet-dump](05-Diagnostics-dotnet-trace-counters-dump.md)
 
 ## See also
 

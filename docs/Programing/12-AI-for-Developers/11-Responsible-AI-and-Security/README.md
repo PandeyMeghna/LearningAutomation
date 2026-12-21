@@ -6,7 +6,7 @@ Safe, secure and responsible AI.
 
 ## Topics
 
-- [ ] Responsible AI, security of AI apps
+- [ ] Responsible AI principles: fairness, transparency, accountability
 - [ ] OWASP Top 10 for LLM applications
 - [ ] Prompt injection defenses
 - [ ] Privacy and PII handling
