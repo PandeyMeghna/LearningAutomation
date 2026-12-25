@@ -6,11 +6,11 @@ Data consistency across services.
 
 ## Topics
 
-- [ ] Distributed transactions, 2PC vs Saga
-- [ ] Saga: choreography vs orchestration
-- [ ] Outbox / Inbox pattern
-- [ ] Idempotency
-- [ ] Event sourcing
+- [ ] [Distributed transactions, 2PC vs Saga](01-Distributed-Transactions-2PC-vs-Saga.md)
+- [ ] [Saga: choreography vs orchestration](02-Saga-Choreography-vs-Orchestration.md)
+- [ ] [Outbox / Inbox pattern](03-Outbox-Inbox-Pattern.md)
+- [ ] [Idempotency](04-Idempotency.md)
+- [ ] [Event sourcing](05-Event-Sourcing.md)
 
 ## See also
 
